@@ -831,6 +831,26 @@
 
       // -------------------- 3. PORTFOLIO PROJECTS & CASE STUDY MODAL --------------------
       const projectsData = [
+            {
+      id: 'nigeria-food-price-tracker',
+      title: 'Nigeria Food Price Analysis',
+      category: 'Python',
+      metricBadge: '239 Months • 4 Staples • Python',
+      summary: 'I analyzed monthly prices of rice, beans, yam and millet across Nigerian markets from 2007 to 2026.',
+      objective: 'Find out how the prices of four staple foods changed in Nigeria, and which ones rose the most between 2020 and 2025.',
+      methodology: 'I cleaned the World Bank food price data with pandas: I converted dates, removed empty prices and duplicates, reshaped the data for four staples, and compared yearly averages to rank the biggest price changes.',
+      githubUrl: 'https://github.com/adenekanikeoluwa-sys/nigeria-food-price-tracker',
+      codeSnippet: `# Remove empty prices and duplicates
+long = long.dropna(subset=["price", "price_date"]).drop_duplicates()
+
+# Percentage change in yearly averages, 2020 to 2025
+change = ((yearly.loc[2025] - yearly.loc[2020]) / yearly.loc[2020] * 100)`,
+      insights: [
+        'Yam prices rose about 430% between 2020 and 2025, the largest increase of the four staples.',
+        'Beans rose about 411% over the same period, while rice rose about 266% and millet about 263%.',
+        'Prices rose sharply from around 2023 onward, with the steepest increases in 2024 and 2025.',
+      ],
+    },
         {
           id: 'commodity-price-pipeline',
           title: 'World Commodity Price Analysis',
